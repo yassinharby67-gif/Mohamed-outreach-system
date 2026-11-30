@@ -36,10 +36,11 @@ def fail(msg):
 def inline(text):
     """Escape, then **bold**, ==orange==, and keep numbers/amounts readable inside Arabic (RTL) text."""
     t = html.escape(str(text), quote=False)
-    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
-    t = re.sub(r"==(.+?)==", r'<span class="hl">\1</span>', t)
+    # Numbers first, so an amount inside **bold** or ==orange== is still isolated.
     t = re.sub(r"(?<![\w>/])(EGP ?[\d,.]+(?: ?(?:→|-&gt;) ?EGP ?[\d,.]+)?|\d+(?:\.\d+)?×|\d[\d,]*(?:\.\d+)?%)(?![\w<])",
                r'<bdi dir="ltr">\1</bdi>', t)
+    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+    t = re.sub(r"==(.+?)==", r'<span class="hl">\1</span>', t)
     return t
 
 
