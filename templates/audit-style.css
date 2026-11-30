@@ -1,0 +1,47 @@
+/* Builtbyjoo audit design (Mohamed). Colors: #FF6600 orange, #000000, #FFFFFF. Font: Cairo. Do not change without Mohamed's OK. */
+:root{--o:#FF6600;--k:#000000;--w:#FFFFFF;--soft:#FFF4EC;--line:#FFD9BF;--mute:#555555}
+@page{size:Letter;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:var(--w)}
+body{font-family:'Cairo',sans-serif;color:var(--k);font-size:14.5px;line-height:1.95;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:8.5in;height:11in;padding:.55in .6in;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.sheet:last-child{page-break-after:auto;break-after:auto}
+.card{background:var(--w);border:1px solid var(--line);border-radius:18px;padding:34px 38px;position:relative}
+.card::before{content:"";position:absolute;top:0;right:38px;left:38px;height:4px;background:var(--o);border-radius:0 0 4px 4px}
+.foot{position:absolute;bottom:.35in;left:.6in;right:.6in;display:flex;justify-content:space-between;font-size:10.5px;color:var(--mute);letter-spacing:.12em}
+.foot b{color:var(--o)}
+.foot span{direction:ltr;unicode-bidi:isolate}
+/* cover */
+.cover{background:var(--k);color:var(--w);border-radius:18px;padding:70px 46px 56px;text-align:center}
+.label{font-size:11px;font-weight:700;letter-spacing:.32em;color:var(--o);direction:ltr}
+.name{font-size:52px;font-weight:800;line-height:1.15;margin:18px 0 10px;direction:ltr}
+.role{font-size:15px;font-weight:600;direction:ltr}
+.rule{width:90px;height:3px;background:var(--o);margin:26px auto;border-radius:3px}
+.lead{font-size:14px;color:#D9D9D9;direction:ltr;max-width:460px;margin:0 auto}
+.first{margin-top:26px}
+/* section */
+.head{display:flex;align-items:baseline;gap:14px;padding-bottom:14px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+.num{font-size:13px;font-weight:800;color:var(--o);letter-spacing:.15em;direction:ltr}
+h2{font-size:23px;font-weight:800;direction:ltr;text-align:right;flex:1}
+p{margin-bottom:13px}
+b,strong{font-weight:800}
+.hl{color:var(--o);font-weight:800}
+ul{list-style:none;margin:6px 0 14px}
+li{position:relative;padding-right:20px;margin-bottom:9px}
+li::before{content:"";position:absolute;right:2px;top:.8em;width:7px;height:7px;border-radius:50%;background:var(--o)}
+ol{list-style:none;counter-reset:n;margin:6px 0 16px}
+ol li{padding-right:42px;margin-bottom:12px}
+ol li::before{counter-increment:n;content:counter(n);width:28px;height:28px;top:.15em;right:0;background:var(--k);color:var(--w);font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.goal{background:var(--soft);border-right:4px solid var(--o);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 18px}
+.stat{border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:center}
+.stat b{display:block;font-size:22px;color:var(--o);direction:ltr}
+.stat span{font-size:12px;color:var(--mute)}
+.flow{display:flex;align-items:center;justify-content:center;gap:18px;border:1.5px solid var(--o);border-radius:999px;padding:12px 24px;margin:18px auto;width:max-content;font-weight:700;direction:ltr}
+.flow i{font-style:normal;color:var(--o);font-size:18px}
+.quote{border:1px dashed var(--o);border-radius:12px;padding:12px 18px;margin:12px 0 16px;font-weight:700}
+.quote small{display:block;font-weight:600;color:var(--mute);font-size:12px}
+.cta{display:inline-block;background:var(--o);color:var(--w);text-decoration:none;font-weight:800;font-size:16px;padding:14px 34px;border-radius:999px;margin:22px 0 10px}
+.thanks{margin-top:34px;font-size:26px;font-weight:800;direction:ltr;text-align:right}
+.thanks span{display:block;font-size:16px;color:var(--o)}
+bdi{unicode-bidi:isolate}

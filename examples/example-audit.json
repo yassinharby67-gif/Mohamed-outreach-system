@@ -1,0 +1,54 @@
+{
+  "lead": {
+    "name": "Alpha Example",
+    "first_name": "ألفا",
+    "role_line": "Performance Marketing & Media Buying · Example Market"
+  },
+  "sources": [
+    {"url": "https://example.invalid/alpha-instagram", "seen_on": "YYYY-MM-DD", "notes": "fixture only, not a real lead"},
+    {"url": "https://example.invalid/alpha-site", "seen_on": "YYYY-MM-DD", "notes": "fixture only"}
+  ],
+  "handoff_summary": "مثال وهمي للتجربة فقط. القوة: Case Studies بالأرقام. الفجوة: الـProof مش ظاهر في المحتوى. الحل الواحد: Results-Led Content. خطوة بكرة: Bio بسطر واحد + تثبيت Case Study. ريسك الـICP: لا يوجد.",
+  "sections": {
+    "strengths": [
+      {"p": "من أقوى الحاجات عندك إن خبرتك **واضحة ومثبتة بالأرقام**: أكتر من **6 سنين** في الـMedia Buying."},
+      {"p": "والـ**Website** بتاعك فيه Case Studies حقيقية بالـCampaign Reports، مش مجرد كلام."},
+      {"p": "كمان الـNiche عندك واضح: **Ecommerce** في سوق محدد. ودي Differentiation قوية."},
+      {"goal": "الفرصة هنا إننا نخلي المحتوى يعكس حجم الخبرة والـResults اللي عندك فعلًا."}
+    ],
+    "consistency": [
+      {"p": "عندك جمهور بيتفاعل معاك على أكتر من منصة."},
+      {"stats": [{"value": "1,000", "label": "Follower (مثال)"}, {"value": "20", "label": "بوست (مثال)"}, {"value": "~3", "label": "بوستات السنة دي (مثال)"}]},
+      {"p": "فيه فرصة إننا نبني **Content System** بسيط ومنتظم، من غير ما يبقى عبء على شغلك."},
+      {"goal": "الهدف إن حضورك بالمحتوى يبقى مستمر ويعكس حجم الشغل اللي بتعمله فعلًا."}
+    ],
+    "short_form": [
+      {"p": "أول حاجة بيشوفها صاحب البيزنس هي **الـBio والـGrid**."},
+      {"quote": {"text": "\"براند كان بيدفع EGP1,000 في كل Purchase… بقى بيدفع EGP100\"", "note": "Hook زي ده بيشد صاحب البيزنس لأنه بيتكلم عن فلوسه (رقم وهمي للمثال)."}},
+      {"ul": ["**Bio واضح:** سطر واحد بيقول بتساعد مين توصل لإيه.", "**Case-Study Hooks:** نبدأ بالنتيجة، وبعدين المشكلة، وبعدين الحل.", "**Time-to-Value:** الـInsight الأساسي يظهر بدري.", "**Pinned Posts:** أقوى 3 نتايج متثبتة فوق."]},
+      {"goal": "الهدف إن كل Reel يوصل للشخص الصح ويقربه خطوة إنه يشتغل معاك."}
+    ],
+    "pov": [
+      {"p": "عجبني إن عندك **وجهة نظر** واضحة في السوق."},
+      {"ul": ["قرارات أخدتها أثناء الـScaling وليه.", "مشاكل متكررة بتلاقيها مع العملاء.", "Case Studies بتوضح طريقة التفكير.", "Behind-the-Scenes من شغلك."]},
+      {"goal": "الهدف إننا نُظهر شخصيتك وطريقة تفكيرك وخبرتك بشكل أعمق."}
+    ],
+    "positioning": [
+      {"p": "عندك **Business-First Approach** واضح على الـWebsite، بس لسه مش ظاهر في المحتوى."},
+      {"ul": ["ليه زيادة الـAd Spend مش دايمًا هي الحل.", "إزاي Tracking غلط بيرفع التكلفة.", "الـFramework اللي بتشتغل بيه."]},
+      {"goal": "الهدف إن أصحاب البيزنس يشوفوك كشخص فاهم البيزنس، مش مجرد Media Buyer."}
+    ],
+    "long_form": [
+      {"p": "الـCase Studies اللي عندك هي **Long-form Content جاهز**."},
+      {"flow": ["One Case Study", "Multiple Content Formats"]},
+      {"ul": ["كل Case Study تبقى فيديو YouTube.", "نطلع منها Reels وCarousels.", "نوجه المهتمين للـCase Study الكاملة."]},
+      {"goal": "Short-form للـDiscovery والـReach، وLong-form لبناء الـDepth والـTrust والـAuthority."}
+    ],
+    "final": [
+      {"p": "ألفا، أنا شايف إن عندك **خبرة قوية** و**Proof** حقيقي بالأرقام."},
+      {"p": "الفرصة الأساسية اللي شايفها مش إنك تنزل أكتر، لكن إننا:"},
+      {"ol": ["نوضّح الـ**Positioning** في الـBio.", "نحوّل الـ**Case Studies** لمحتوى.", "نبني **Content Presence** منتظم.", "نُظهر **وجهة نظرك** أكتر.", "نبني **Content Ecosystem** مترابط."]},
+      {"goal": "خطوة تقدر تبدأ بيها بكرة: اكتب الـBio في سطر واحد (مين بتساعده + النتيجة)، وثبّت أقوى Case Study عندك."}
+    ]
+  }
+}

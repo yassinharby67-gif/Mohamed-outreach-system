@@ -1,0 +1,44 @@
+{
+  "title": "Personal Brand & Content Audit input (Agent 06)",
+  "type": "object",
+  "required": ["lead", "sections"],
+  "properties": {
+    "lead": {
+      "type": "object",
+      "required": ["name", "first_name", "role_line"],
+      "properties": {
+        "name": {"type": "string", "description": "Full display name on the cover, in English letters"},
+        "first_name": {"type": "string", "description": "Used to open page 07"},
+        "role_line": {"type": "string", "description": "One English line under the name"}
+      }
+    },
+    "sources": {
+      "type": "array",
+      "description": "Every public page read, with the date. For Yassin's review, not printed in the PDF.",
+      "items": {"type": "object", "properties": {"url": {"type": "string"}, "seen_on": {"type": "string"}, "notes": {"type": "string"}}}
+    },
+    "handoff_summary": {"type": "string", "description": "5 lines for Yassin: strength, gap, one solution, step for tomorrow, ICP risk"},
+    "sections": {
+      "type": "object",
+      "required": ["strengths", "consistency", "short_form", "pov", "positioning", "long_form", "final"],
+      "additionalProperties": {"$ref": "#/$defs/blocks"}
+    }
+  },
+  "$defs": {
+    "blocks": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "oneOf": [
+          {"type": "object", "required": ["p"], "properties": {"p": {"type": "string"}}, "additionalProperties": false},
+          {"type": "object", "required": ["goal"], "properties": {"goal": {"type": "string"}}, "additionalProperties": false},
+          {"type": "object", "required": ["ul"], "properties": {"ul": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+          {"type": "object", "required": ["ol"], "properties": {"ol": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+          {"type": "object", "required": ["flow"], "properties": {"flow": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "string"}}}, "additionalProperties": false},
+          {"type": "object", "required": ["quote"], "properties": {"quote": {"type": "object", "required": ["text"], "properties": {"text": {"type": "string"}, "note": {"type": "string"}}}}, "additionalProperties": false},
+          {"type": "object", "required": ["stats"], "properties": {"stats": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "object", "required": ["value", "label"], "properties": {"value": {"type": "string"}, "label": {"type": "string"}}}}}, "additionalProperties": false}
+        ]
+      }
+    }
+  }
+}

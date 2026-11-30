@@ -1,6 +1,6 @@
 # Mohamed Outreach System
 
-**Draft-only multi-agent outreach workflow and skills pack (lead discovery, qualification, CRM drafts, reply drafts, chat analysis). Instruction files only, not deployed automation. All sends are manual.**
+**Draft-only multi-agent outreach workflow and skills pack (lead discovery, qualification, CRM drafts, reply drafts, chat analysis, personal brand audits). Instruction files only, not deployed automation. All sends are manual.**
 
 نظام محمول لتنظيم مراحل الـOutreach من جمع الـLeads لحد تحليل الشاتات. الـRepository ده وثائق وقوالب وقواعد تشغيل، مش نظام بيشتغل لوحده بمجرد رفعه على GitHub.
 
@@ -19,6 +19,7 @@
 3. `03-crm-and-drafts`: تجهيز CRM والمسودات فقط بعد الموافقة على Mapping.
 4. `04-replies`: تصنيف الردود وصياغة الرد التالي.
 5. `05-chat-analysis`: تحليل الشاتات السابقة والـGhosting بدون تحويل الصمت إلى حقيقة.
+6. `06-audit`: Personal Brand & Content Audit بطريقة محمد. تحط لينكات الـLead، يطلع PDF من 8 صفحات بنفس شكل وترتيب وألوان الـAudits بتاعت محمد. اقرأ `agents/06-audit/SKILL.md`.
 
 ## طريقة الاستخدام المختصرة
 

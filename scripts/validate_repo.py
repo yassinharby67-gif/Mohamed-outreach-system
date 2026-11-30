@@ -20,7 +20,8 @@ def scan(path):
   u=m.group(0).rstrip('.,')
   if 'example.invalid' not in u and '<' not in u and 'localhost' not in u:
    hits.append(('real_url',u))
- hits=[h for h in hits if not (h[0]=='handle' and h[1] in ('@placeholder','@example'))]
+ # '@page' is the CSS print rule in templates/audit-style.css, not an account handle.
+ hits=[h for h in hits if not (h[0]=='handle' and h[1] in ('@placeholder','@example','@page'))]
  return hits
 
 def run_scan(base):
