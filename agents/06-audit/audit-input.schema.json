@@ -17,7 +17,8 @@
       "description": "Every public page read, with the date. For Yassin's review, not printed in the PDF.",
       "items": {"type": "object", "properties": {"url": {"type": "string"}, "seen_on": {"type": "string"}, "notes": {"type": "string"}}}
     },
-    "handoff_summary": {"type": "string", "description": "5 lines for Yassin: strength, gap, one solution, step for tomorrow, ICP risk"},
+    "tone": {"type": "string", "enum": ["egyptian", "formal"], "description": "egyptian (default) or formal = Modern Standard Arabic for Gulf leads. Write every section in the same tone."},
+    "handoff_summary":{"type": "string", "description": "5 lines for Yassin: strength, gap, one solution, step for tomorrow, ICP risk"},
     "sections": {
       "type": "object",
       "required": ["strengths", "consistency", "short_form", "pov", "positioning", "long_form", "final"],

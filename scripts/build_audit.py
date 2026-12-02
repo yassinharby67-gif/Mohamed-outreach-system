@@ -28,6 +28,16 @@ SECTIONS = [
 ]
 TOTAL = 8
 
+# Page 08 text. "tone": "formal" in the JSON = Modern Standard Arabic (for Gulf leads, e.g. Saudi).
+NEXT_STEP = {
+    "egyptian": ("ده <b>Audit مبدئي</b> لأهم الفرص اللي شايفها في الـPersonal Brand والـContent Strategy.",
+                 "ولو حابب نناقش الاتجاه ده بشكل أعمق، ممكن نعمل <b>Meeting</b> نتكلم فيها عن الـStrategy المناسبة ليك وإزاي ننفذها بما يتناسب مع شغلك وأهدافك الحالية.",
+                 "احجز Meeting الآن ←"),
+    "formal": ("هذا <b>تقييم مبدئي</b> لأبرز الفرص التي نراها في العلامة الشخصية واستراتيجية المحتوى.",
+               "وإن رغبتم في مناقشة هذا التوجه بصورة أعمق، يسعدنا ترتيب <b>اجتماع</b> نستعرض فيه الاستراتيجية المناسبة وآليات تنفيذها بما يتوافق مع أعمالكم وأهدافكم الحالية.",
+               "احجز موعد الاجتماع ←"),
+}
+
 
 def fail(msg):
     sys.exit("build_audit: " + msg)
@@ -101,10 +111,10 @@ def build_html(data, booking_url):
     for n, (key, title) in enumerate(SECTIONS, start=1):
         c = card(n, key, title, secs[key], " first" if n == 1 else "")
         pages.append(f'<section class="sheet">\n{cover + chr(10) if n == 1 else ""}{c}\n  {foot(n)}\n</section>')
+    p1, p2, cta = NEXT_STEP.get(data.get("tone", "egyptian"), NEXT_STEP["egyptian"])
     nxt = ('  <div class="card">\n    <div class="head"><h2>Next Step</h2><span class="num">08</span></div>\n'
-           '    <p>ده <b>Audit مبدئي</b> لأهم الفرص اللي شايفها في الـPersonal Brand والـContent Strategy.</p>\n'
-           '    <p>ولو حابب نناقش الاتجاه ده بشكل أعمق، ممكن نعمل <b>Meeting</b> نتكلم فيها عن الـStrategy المناسبة ليك وإزاي ننفذها بما يتناسب مع شغلك وأهدافك الحالية.</p>\n'
-           f'    <a class="cta" href="{html.escape(booking_url, quote=True)}">احجز Meeting الآن ←</a>\n'
+           f'    <p>{p1}</p>\n    <p>{p2}</p>\n'
+           f'    <a class="cta" href="{html.escape(booking_url, quote=True)}">{cta}</a>\n'
            '    <div class="thanks">Thanks<span>Mohamed</span></div>\n  </div>')
     pages.append(f'<section class="sheet">\n{nxt}\n  {foot(8)}\n</section>')
     css = CSS.read_text(encoding="utf-8")
@@ -161,13 +171,14 @@ def main():
         pass
     data = json.loads(src.read_text(encoding="utf-8"))
     name = data.get("lead", {}).get("name", "Lead")
-    base = src.parent / f"{name} — Personal Brand & Content Audit"
-    out_html = base.with_suffix(".html")
+    # Append the extension as text: with_suffix() would cut names with a dot ("Dr. X").
+    base = f"{name} — Personal Brand & Content Audit"
+    out_html = src.parent / (base + ".html")
     out_html.write_text(build_html(data, read_booking(a.config)), encoding="utf-8")
     print("html:", out_html)
     if a.html_only:
         return
-    out_pdf = base.with_suffix(".pdf")
+    out_pdf = src.parent / (base + ".pdf")
     subprocess.run([find_chrome(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
                     "--virtual-time-budget=8000", f"--print-to-pdf={out_pdf}", out_html.as_uri()],
                    check=True, capture_output=True)
