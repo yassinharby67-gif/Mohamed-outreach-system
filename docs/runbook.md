@@ -45,6 +45,10 @@
 
 لما Lead يطلب Breakdown أو Audit (`AUDIT_REQUESTED`) أو ياسين يقرر يبعته: اتبع `agents/06-audit/SKILL.md`. الـJSON والـPDF يتحفظوا خارج الريبو. لازم `BOOKING_URL` في `config.local`. الـPDF يفضل `DRAFT` لحد ما ياسين يراجعه، ويبقى `AUDIT_SENT` بعد تأكيد الإرسال اليدوي فقط.
 
+## تشغيل Content Ideas
+
+بعد `AUDIT_SENT` بس: اتبع `agents/07-content-ideas/SKILL.md`. المدخل ملف الـAudit JSON + آخر رسالة اتبعتت وآخر رد. المخرج 5 أفكار + مسودة Follow-up بحالة `DRAFT`، والملفات خارج الريبو. راجع بـ`scripts/check_content_ideas.py` قبل التسليم لياسين.
+
 ## تشغيل Chat Analysis
 
 لا تخترع وقت إرسال أو Read receipt. فرّق بين اقتباس مثبت وفرضية. الصمت وحده لا يثبت دافعًا. لو وقت الصمت قصير، استخدم `REPLY_PENDING`.

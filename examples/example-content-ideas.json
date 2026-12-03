@@ -1,0 +1,83 @@
+{
+  "lead": {"name": "Alpha Example", "first_name": "ألفا", "channel": "whatsapp"},
+  "audit_file": "example-audit.json",
+  "tone": "egyptian",
+  "breakdown_analysis": {
+    "core_strength": "خبرة 6 سنين في الـMedia Buying ومثبتة بـCase Studies حقيقية على الـWebsite، وNiche واضح (Ecommerce).",
+    "main_gap": "الـProof موجود على الـWebsite بس مش ظاهر في المحتوى.",
+    "one_solution": "Results-Led Content.",
+    "tomorrow_step": "اكتب الـBio في سطر واحد (مين بتساعده + النتيجة)، وثبّت أقوى Case Study عندك.",
+    "raw_material": [
+      {"item": "Case Studies بالـCampaign Reports على الـWebsite", "source_section": "strengths"},
+      {"item": "Hook حالة الـPurchase من EGP1,000 لـEGP100 (رقم مثال)", "source_section": "short_form"},
+      {"item": "قرارات الـScaling ومشاكل العملاء المتكررة", "source_section": "pov"},
+      {"item": "الـFramework اللي بيشتغل بيه", "source_section": "positioning"}
+    ],
+    "proof_numbers": ["6 سنين في الـMedia Buying", "EGP1,000 لـEGP100 في الـPurchase (رقم مثال)"]
+  },
+  "ideas": [
+    {
+      "title": "أقوى Case Study في 30 ثانية",
+      "hook": "براند كان بيدفع 1,000 جنيه في كل Purchase… النهارده بيدفع 100",
+      "format": "Reel",
+      "angle": "proof",
+      "source_section": "short_form",
+      "source_quote": "Case-Study Hooks: نبدأ بالنتيجة، وبعدين المشكلة، وبعدين الحل.",
+      "uses_material": "نفس الـCase Study اللي هيثبتها في خطوة بكرة، بالأرقام اللي في الـCampaign Report.",
+      "serves_solution": "أول قطعة Results-Led: النتيجة الأول وبعدها إزاي وصلها.",
+      "cta": "لو عندك Ecommerce وتكلفة الـPurchase عالية، ابعتلي كلمة \"تكلفة\"."
+    },
+    {
+      "title": "القرار اللي عملته وقت الـScaling",
+      "hook": "لما البراند ده بدأ يكبر، أول حاجة عملتها إني وقفت أزوّد الميزانية",
+      "format": "Reel",
+      "angle": "process",
+      "source_section": "pov",
+      "source_quote": "قرارات أخدتها أثناء الـScaling وليه.",
+      "uses_material": "قرار حقيقي من واحدة من الـCase Studies اللي على الـWebsite.",
+      "serves_solution": "بيوري التفكير اللي ورا النتيجة، مش النتيجة بس.",
+      "cta": "اكتب \"Scaling\" لو عايز تعرف الخطوة اللي بعدها."
+    },
+    {
+      "title": "زيادة الـAd Spend مش دايمًا الحل",
+      "hook": "لو الإعلان مش جايب، آخر حاجة تعملها إنك تزود الفلوس",
+      "format": "Carousel",
+      "angle": "pov",
+      "source_section": "positioning",
+      "source_quote": "ليه زيادة الـAd Spend مش دايمًا هي الحل.",
+      "uses_material": "رأيه المهني من الـBusiness-First Approach اللي على الـWebsite.",
+      "serves_solution": "بيقدّمه كشخص فاهم البيزنس قبل الأرقام، وده اللي بيخلي الـProof يتصدق.",
+      "cta": "احفظ البوست وارجعله قبل ما تزود الميزانية الجاية."
+    },
+    {
+      "title": "الغلطة اللي بشوفها في كل حساب جديد",
+      "hook": "أول ما بفتح أي Ad Account جديد بدور على حاجة واحدة: الـTracking",
+      "format": "Reel",
+      "angle": "objection",
+      "source_section": "positioning",
+      "source_quote": "إزاي Tracking غلط بيرفع التكلفة.",
+      "uses_material": "المشكلة المتكررة اللي بيلاقيها مع العملاء.",
+      "serves_solution": "بيحوّل خبرة الـ6 سنين لنقطة يشوفها صاحب البيزنس في حسابه هو.",
+      "cta": "لو مش متأكد الـTracking عندك سليم، ابعتلي DM."
+    },
+    {
+      "title": "Case Study كاملة على YouTube",
+      "hook": "من 1,000 لـ100 جنيه في الـPurchase: القصة كاملة بالأرقام",
+      "format": "YouTube",
+      "angle": "story",
+      "source_section": "long_form",
+      "source_quote": "كل Case Study تبقى فيديو YouTube.",
+      "uses_material": "نفس الـCase Study بتاعة فكرة 1، بالتفصيل من أول يوم.",
+      "serves_solution": "النسخة الطويلة من الـProof، ومنها يطلع Reels وCarousels.",
+      "cta": "لينك الـCase Study الكاملة في الوصف."
+    }
+  ],
+  "followup": {
+    "status": "DRAFT",
+    "send_decision": "نبعت",
+    "continues_from": "الـAudit اتبعت على WhatsApp (مثال)",
+    "ideas_used": [1, 3],
+    "message": "أهلًا يا أستاذ ألفا، معاك ياسين\n\nبعد الـAudit اللي بعتهولك، محمد طلّع كام فكرة محتوى من شغلك نفسه\n\nأولها ريل يبدأ بالنتيجة على طول: \"براند كان بيدفع 1,000 جنيه في كل Purchase… النهارده بيدفع 100\" وبعدها إزاي وصلت لكده. ده نفس الـCase Study اللي على الـWebsite بس الناس تشوفها في أول ثانية\n\nوالتانية Carousel عن ليه زيادة الـAd Spend مش دايمًا الحل، لأن ده بيوري إنك فاهم البيزنس مش الإعلانات بس\n\nفيه 3 أفكار كمان جاهزين. تحب نبعتهملك ونتكلم فيهم في مكالمة قصيرة؟"
+  },
+  "uncertainties": ["مثال وهمي: الأرقام والـCase Study غير حقيقية."]
+}

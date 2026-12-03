@@ -1,0 +1,62 @@
+{
+  "title": "Content ideas from a lead's audit (Agent 07)",
+  "type": "object",
+  "required": ["lead", "audit_file", "breakdown_analysis", "ideas", "followup", "uncertainties"],
+  "properties": {
+    "lead": {
+      "type": "object",
+      "required": ["name", "first_name"],
+      "properties": {
+        "name": {"type": "string", "description": "Same as lead.name in the audit JSON"},
+        "first_name": {"type": "string"},
+        "channel": {"type": "string", "enum": ["whatsapp", "instagram"]}
+      }
+    },
+    "audit_file": {"type": "string", "description": "File name of the audit JSON these ideas come from (no folders with real names in the repo)"},
+    "tone": {"type": "string", "enum": ["egyptian", "formal"], "description": "Same as the audit"},
+    "breakdown_analysis": {
+      "type": "object",
+      "required": ["core_strength", "main_gap", "one_solution", "tomorrow_step", "raw_material", "proof_numbers"],
+      "properties": {
+        "core_strength": {"type": "string"},
+        "main_gap": {"type": "string"},
+        "one_solution": {"type": "string"},
+        "tomorrow_step": {"type": "string"},
+        "raw_material": {"type": "array", "items": {"type": "object", "required": ["item", "source_section"], "properties": {"item": {"type": "string"}, "source_section": {"type": "string"}}}},
+        "proof_numbers": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "ideas": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["title", "hook", "format", "angle", "source_section", "source_quote", "uses_material", "serves_solution", "cta"],
+        "properties": {
+          "title": {"type": "string"},
+          "hook": {"type": "string", "description": "First-second line in the lead's own voice"},
+          "format": {"type": "string", "enum": ["Reel", "Carousel", "YouTube", "Story", "Post"]},
+          "angle": {"type": "string", "enum": ["proof", "process", "pov", "objection", "story"]},
+          "source_section": {"type": "string", "enum": ["strengths", "consistency", "short_form", "pov", "positioning", "long_form", "final"]},
+          "source_quote": {"type": "string", "description": "Copied word for word from that audit section"},
+          "uses_material": {"type": "string"},
+          "serves_solution": {"type": "string"},
+          "cta": {"type": "string"}
+        }
+      }
+    },
+    "followup": {
+      "type": "object",
+      "required": ["status", "send_decision", "ideas_used", "message"],
+      "properties": {
+        "status": {"type": "string", "enum": ["DRAFT"]},
+        "send_decision": {"type": "string", "enum": ["نبعت", "ما نبعتش"]},
+        "continues_from": {"type": "string", "description": "The last message actually sent (usually the audit)"},
+        "ideas_used": {"type": "array", "minItems": 0, "maxItems": 2, "items": {"type": "integer", "minimum": 1, "maximum": 5}},
+        "message": {"type": "string"}
+      }
+    },
+    "uncertainties": {"type": "array", "items": {"type": "string"}}
+  }
+}
