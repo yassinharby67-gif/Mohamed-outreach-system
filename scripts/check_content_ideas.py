@@ -101,6 +101,10 @@ def check(ideas, audit):
             errs.append("followup.message is empty")
         if re.search(r"https?://|calendly|wa\.me", fu.get("message", ""), re.I):
             errs.append("followup has a link; no booking link in the follow-up")
+        if re.search(r"مكالم|ميتنج|\bcall\b|\bmeeting\b|زووم|zoom", fu.get("message", ""), re.I):
+            errs.append("followup asks for a call or meeting; the lead asks for the call himself (rule from 3 Dec)")
+        if fu.get("message", "").count("؟") + fu.get("message", "").count("?") > 1:
+            errs.append("followup has more than one question; ask one short question only")
         lines = [x for x in fu.get("message", "").splitlines() if x.strip()]
         if len(lines) > 12:
             errs.append(f"followup is {len(lines)} lines; keep it 6 to 10")

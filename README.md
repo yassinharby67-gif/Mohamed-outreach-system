@@ -14,7 +14,7 @@
 
 ## مكونات النظام
 
-1. `01-lead-discovery`: جمع خام بحد أدنى Instagram وWebsite.
+1. `01-lead-discovery`: جمع خام بحد أدنى Instagram عام (بيتحسب Website)، من مصر بس دلوقتي. القواعد في `context/icp.md`.
 2. `02-qualification`: التحقق والتأهيل والتحليل العام.
 3. `03-crm-and-drafts`: تجهيز CRM والمسودات فقط بعد الموافقة على Mapping.
 4. `04-replies`: تصنيف الردود وصياغة الرد التالي.

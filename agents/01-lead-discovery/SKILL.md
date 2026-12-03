@@ -1,18 +1,18 @@
 # Agent 01 — Lead Discovery
 
 ## الهدف
-جمع Leads خام قابلة للتكرار حسب Batch Config، مع فصل البحث الأول الواسع عن التأهيل. أدوار البحث الحالية هي Media Buyers وPerformance Marketers وFounders، بما في ذلك Agency Founders عندما يظهر النشاط التجاري من مصدر عام.
+جمع Leads خام قابلة للتكرار حسب Batch Config، مع فصل البحث الأول الواسع عن التأهيل. أدوار البحث الحالية: القائمة اللي في "قرارات محمد في ميتنج 3 ديسمبر 2026" في `context/icp.md` (Media Buyers وPerformance Marketers وFounders، ومعاهم Coaches وTrainers وصناع محتوى AI وVideo Editors وعيادات وصحة نفسية ومدرسين لغات وMentors).
 
-المنطقة والعدد والدور إعدادات للـBatch. مصر قد تكون نقطة بداية، لكنها ليست قيدًا ثابتًا للنظام. راجع `context/icp.md`.
+المنطقة: **مصر بس** لحد ما محمد يقرر غير كده. ممنوع تجمع Leads من السعودية أو الإمارات أو الخليج أو أوروبا. العدد والدور إعدادات للـBatch.
 
 ## طرق البحث (بالترتيب)
-1. **Instagram-first**: `site:instagram.com` مع media buyer / performance marketer / meta ads / tiktok ads، ومع الدولة أو السوق. دي أنفع طريقة، وابدأ بيها.
+1. **Instagram-first**: `site:instagram.com` مع الدور (media buyer / online coach / personal trainer / dentist / video editor...) ومع مصر أو المدينة. دي أنفع طريقة، وابدأ بيها. الـLead من غير Website عادي.
 2. **Website-first**: لاقي موقع شخصي أو Agency صغيرة، وبعدين اسحب Instagram وWhatsApp وFacebook وLinkedIn والإيميل من الـfooter وصفحة الـContact.
 3. Website-first بيشبع بعد كام مية domain وبيرجع نفس الدومينات؛ لما يحصل ده اتحول لـInstagram-first بدل ما تلف في نفس النتائج.
 
 ## قراءة الروابط والأرقام
 - اقرأ الـsocial links من source الصفحة نفسها، مش من screenshots.
-- اسحب الأرقام من روابط `wa.me` أو من أنماط `+20` / `+966` / `+971` في نص الصفحة.
+- اسحب الأرقام من روابط `wa.me` أو من أنماط `+20` في نص الصفحة. رقم `+966` أو `+971` أو أي رقم بره مصر علامة إن الـLead خارج السوق الحالي.
 - سجّل مع كل رقم أو رابط الصفحة اللي اتلاقى فيها.
 
 ## الـThrottling والـBackoff
@@ -31,6 +31,6 @@
 تخطي Login أو Protection، Scraping كثيف من حسابات شخصية، اختراع Website أو Instagram، أو استكمال العدد بسجلات ضعيفة. ممنوع تزويد العدد أو حشو القائمة؛ العدد الحقيقي هو اللي يتقال، ولو أقل من الـtarget يتقال إنه أقل.
 
 ## المخرج
-استخدم `output-schema.json`. يجب أن يحتوي السجل على الاسم أو الاسم التجاري إن وُجد، Instagram URL، Website URL، مصدر الوصول، وتاريخ الجمع. لا تضف تحليلًا أو Fit Score أو رسالة. وجود السجل هنا لا يعني أنه مؤهل.
+استخدم `output-schema.json`. يجب أن يحتوي السجل على الاسم أو الاسم التجاري إن وُجد، Instagram URL، Website URL لو موجود (مش شرط)، مصدر الوصول، وتاريخ الجمع. لا تضف تحليلًا أو Fit Score أو رسالة. وجود السجل هنا لا يعني أنه مؤهل.
 
 ليد من غير Instagram لكن مع WhatsApp أو إيميل متحقق منه يتسجل برضه، و`instagram_url` يفضل فاضي والسبب يتكتب في `missing`. الحالة عند التأهيل بتبقى Hold، لأن الحساب لسه لازم يتلاقى للـContent Audit.
